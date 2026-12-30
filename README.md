@@ -4,6 +4,20 @@ Technical whitepaper · Edition 1.0 · 30 December 2026
 
 [Read the PDF](ProTrader-Whitepaper.pdf)
 
+## ProTrader Panel 1.6.0 for MetaTrader 5
+
+[Download the compiled panel from Releases](https://github.com/drparsaee/protrader-whitepaper/releases/tag/v1.6.0)
+
+- Choose fixed lots, cash risk or fractional risk under **Guard > Sizing**.
+- Apply optional portfolio, pyramiding and correlation limits to new entries. Risk parity sizing limits the proposed entry without rebalancing existing positions.
+- Review Guard rules, edit pending orders and select a trailing method per position.
+
+In MT5, open **File > Open Data Folder**, copy the EX5 into **MQL5/Experts** as **ProTrader Panel.ex5**, then refresh Expert Advisors in Navigator. Attach it to a demo chart first. Access requires a valid license or an eligible five-day trial.
+
+The GitHub source archives contain documentation only. The agent interface described below is a proposal.
+
+---
+
 ## Who can commit account risk?
 
 ProTrader proposes a shared risk check for orders submitted by people and software agents in MetaTrader 5.
@@ -107,4 +121,4 @@ Open a GitHub issue with a synthetic failure case. Include the starting balance,
 
 ### Public scope
 
-This repository hosts the design paper. It does not distribute the commercial panel or a production API. Keep credentials, account numbers, real trading records and proprietary strategy logic out of public issues.
+This repository hosts the design paper. The Releases section provides the compiled panel only. No production agent API or commercial source code is included. Keep credentials, account numbers, real trading records and proprietary strategy logic out of public issues.
