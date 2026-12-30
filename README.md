@@ -8,6 +8,8 @@ Technical whitepaper · Edition 1.0 · 30 December 2026
 
 [Download the compiled panel from Releases](https://github.com/drparsaee/protrader-whitepaper/releases/tag/v1.6.0)
 
+**[Buy a ProTrader license on Telegram](https://t.me/ProTraderPanelBot)**
+
 - Choose fixed lots, cash risk or fractional risk under **Guard > Sizing**.
 - Apply optional portfolio, pyramiding and correlation limits to new entries. Risk parity sizing limits the proposed entry without rebalancing existing positions.
 - Review Guard rules, edit pending orders and select a trailing method per position.
