@@ -9,9 +9,9 @@
 <p align="center">MetaTrader 5 · Panel 1.6.0 · Five-day trial for eligible accounts</p>
 <p align="center">
   <a href="https://github.com/drparsaee/ProTrader/releases/download/v1.6.0/ProTrader.Panel.ex5"><img src="https://img.shields.io/badge/Download-EX5-1769C2?style=for-the-badge" alt="Download EX5"></a>
-  <a href="https://t.me/ProTraderPanelBot"><img src="https://img.shields.io/badge/Buy_License-007B69?style=for-the-badge" alt="Buy license"></a>
+  <a href="https://t.me/ProTraderPanelBot?start=repo_buy"><img src="https://img.shields.io/badge/Buy_License-007B69?style=for-the-badge" alt="Buy license"></a>
   <a href="#affiliate-program"><img src="https://img.shields.io/badge/Affiliate-304560?style=for-the-badge" alt="Affiliate"></a>
-  <a href="https://t.me/ProTraderPanelBot?start=tour"><img src="https://img.shields.io/badge/Watch_Demo-304560?style=for-the-badge" alt="Watch demo"></a>
+  <a href="https://t.me/ProTraderPanelBot?start=repo_demo"><img src="https://img.shields.io/badge/Watch_Demo-304560?style=for-the-badge" alt="Watch demo"></a>
 </p>
 
 [Product site](https://drparsaee.github.io/ProTrader/) · [English](docs/en.md) · [Español](docs/es.md) · [العربية](docs/ar.md) · [Português](docs/pt.md)
@@ -29,19 +29,19 @@ Preview the estimated loss at your stop, size the order and review account rules
 
 ## Watch demo
 
-[Watch the product tour on Telegram](https://t.me/ProTraderPanelBot?start=tour) to see the panel in MetaTrader 5.
+[Watch the product tour on Telegram](https://t.me/ProTraderPanelBot?start=repo_demo) to see the panel in MetaTrader 5.
 
 ## Install the panel
 
 1. Download **ProTrader.Panel.ex5** from [Release 1.6.0](https://github.com/drparsaee/ProTrader/releases/tag/v1.6.0). The source archives contain documentation and brand assets only.
 2. In MT5, open **File → Open Data Folder**. Save the file in **MQL5/Experts** as **ProTrader Panel.ex5**.
-3. Refresh **Expert Advisors** in Navigator and attach the panel to a demo chart. Start an eligible trial or [get a license on Telegram](https://t.me/ProTraderPanelBot).
+3. Refresh **Expert Advisors** in Navigator and attach the panel to a demo chart. Start an eligible trial or [get a license on Telegram](https://t.me/ProTraderPanelBot?start=repo_buy).
 
 Test your settings on a demo account. Estimated losses can differ from actual fills.
 
 ## Affiliate Program
 
-**[Become an Affiliate on Telegram](https://t.me/ProTraderPanelBot)**
+**[Become an Affiliate on Telegram](https://t.me/ProTraderPanelBot?start=repo_partner)**
 
 Open **My Account → Affiliate** to copy your personal invite link or code. The same dashboard shows your referrals and earned rewards.
 
@@ -63,3 +63,5 @@ For example, referral 20 earns you 20% and referral 21 earns you 30%. Higher rat
 
 
 [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [Terms](LICENSE.md) · [Discussions](https://github.com/drparsaee/ProTrader/discussions) · [Report a bug](https://github.com/drparsaee/ProTrader/issues/new/choose)
+
+[Get the EX5 on Telegram](https://t.me/ProTraderPanelBot?start=repo_file) · Tagged bot links record the first source for delivery, license and purchase reporting.
