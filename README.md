@@ -16,6 +16,24 @@ Technical whitepaper · Edition 1.0 · 30 December 2026
 
 In MT5, open **File > Open Data Folder**, copy the EX5 into **MQL5/Experts** as **ProTrader Panel.ex5**, then refresh Expert Advisors in Navigator. Attach it to a demo chart first. Access requires a valid license or an eligible five-day trial.
 
+## Affiliate Program
+
+**[Become an Affiliate on Telegram](https://t.me/ProTraderPanelBot)**
+
+Open **My Account → Affiliate** to copy your personal invite link or code. The same dashboard shows your referrals and earned rewards.
+
+| Qualifying referral number this month | Commission on eligible sales |
+| --- | ---: |
+| 1–20 | 20% |
+| 21–100 | 30% |
+| 101 onward | 40% |
+
+For example, referral 20 earns you 20% and referral 21 earns you 30%. Higher rates apply only to new referrals. Earlier rewards stay unchanged.
+
+- **Eligible orders.** Earn commission on each referral’s first two qualifying orders after code registration. Earlier purchases do not count.
+- **Buyer bonus.** The first qualifying purchase includes 10 extra days per month purchased. A three-month purchase adds 30 days.
+- **Reward review.** Eligible rewards are reviewed every five days. Payment timing may vary. Confirm payout arrangements with ProTrader support through Telegram.
+
 The GitHub source archives contain documentation only. The agent interface described below is a proposal.
 
 ---
