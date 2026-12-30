@@ -1,0 +1,25 @@
+name: Panel bug
+description: Report a reproducible issue with synthetic data
+title: "[Panel] "
+body:
+  - type: markdown
+    attributes:
+      value: Public report. Never include account details, order IDs, screenshots, logs or activation codes. For security or billing use private Telegram support.
+  - type: input
+    id: versions
+    attributes:
+      label: Panel version, MT5 build and operating system
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce on a demo chart
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true

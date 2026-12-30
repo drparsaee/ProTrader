@@ -11,8 +11,10 @@
   <a href="https://github.com/drparsaee/ProTrader/releases/download/v1.6.0/ProTrader.Panel.ex5"><img src="https://img.shields.io/badge/Download-EX5-1769C2?style=for-the-badge" alt="Download EX5"></a>
   <a href="https://t.me/ProTraderPanelBot"><img src="https://img.shields.io/badge/Buy_License-007B69?style=for-the-badge" alt="Buy license"></a>
   <a href="#affiliate-program"><img src="https://img.shields.io/badge/Affiliate-304560?style=for-the-badge" alt="Affiliate"></a>
-  <a href="#watch-demo"><img src="https://img.shields.io/badge/Watch_Demo-304560?style=for-the-badge" alt="Watch demo"></a>
+  <a href="https://t.me/ProTraderPanelBot?start=tour"><img src="https://img.shields.io/badge/Watch_Demo-304560?style=for-the-badge" alt="Watch demo"></a>
 </p>
+
+[Product site](https://drparsaee.github.io/ProTrader/) · [English](docs/en.md) · [Español](docs/es.md) · [العربية](docs/ar.md) · [Português](docs/pt.md)
 
 ## Plan and manage trades in MT5
 
@@ -27,7 +29,7 @@ Preview the estimated loss at your stop, size the order and review account rules
 
 ## Watch demo
 
-[Open the ProTrader Telegram bot](https://t.me/ProTraderPanelBot) and select **Watch Tour** to see the panel in MetaTrader 5.
+[Watch the product tour on Telegram](https://t.me/ProTraderPanelBot?start=tour) to see the panel in MetaTrader 5.
 
 ## Install the panel
 
@@ -58,3 +60,6 @@ For example, referral 20 earns you 20% and referral 21 earns you 30%. Higher rat
 ## Documentation
 
 [Technical whitepaper](docs/whitepaper.md) · [PDF edition](ProTrader-Whitepaper.pdf) · [Release notes](https://github.com/drparsaee/ProTrader/releases/tag/v1.6.0)
+
+
+[Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [Terms](LICENSE.md) · [Discussions](https://github.com/drparsaee/ProTrader/discussions) · [Report a bug](https://github.com/drparsaee/ProTrader/issues/new/choose)
